@@ -9,7 +9,7 @@ It synthesizes evidence, assigns a **Truth Score**, and presents annotated sourc
 - You are responsible for verifying outputs. AI systems can sometimes be wrong, incomplete, outdated, or misleading.  
 - The developer accepts **no liability** for mistakes, omissions, or outcomes from using this extension.  
 - Results are for **information only** (not legal, medical, or financial advice). Always check original/primary sources.  
-- This extension is for **AI‑assisted fact‑checking** which means that the AI ASSISTS YOU to make the final decision about whether the claim is true or not and to what extent. This helps with the development of critical thinking and the avoidance of an absolute "True or False" rationale that may lead to partisan bipolar way of thinking. Always check original/primary sources.  
+- This extension is for **AI‑assisted fact‑checking** which means that the AI ASSISTS YOU to make the final decision about whether the claim is true or not and to what extent. This helps with the development of critical thinking and the avoidance of an absolute "True or False" rationale that may lead to partisan bipolar way of thinking.  
 ---
 
 ### 🌍 Quick Links
